@@ -1,8 +1,9 @@
 
 .card-container {
     display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
     gap: 40px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));    
 }
 
 
@@ -16,7 +17,7 @@
 
 
 .card img {
-    width: 300px;
+    width: 100%;
     border-top-right-radius: 20px;
     border-top-left-radius: 20px;
 }
@@ -45,4 +46,12 @@
 .card button:hover {
     transform: translateY(1px);
     box-shadow: none;
+}
+
+
+.h1 {
+    text-align: center;
+    margin: 40px 0;
+    margin-bottom: 40px;
+    font-size: 40px;
 }
