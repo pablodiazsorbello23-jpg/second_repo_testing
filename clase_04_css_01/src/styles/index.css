@@ -55,3 +55,104 @@
     margin-bottom: 40px;
     font-size: 40px;
 }
+
+.h1 span {
+    color: #B6967D;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Google Sans", Helvetica, sans-serif;
+    color: #1a1a1a;
+    min-height: 100vh;
+}
+
+/* Barra de navegación */
+.navbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 15px 25px;
+    background-color: rgba(255, 255, 255, 0.85);
+    border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.btn {
+    text-decoration: none;
+    color: #1a1a1a;
+    background-color: #ffffff;
+    border: 1px solid #1a1a1a;
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    transition: all 0.2s ease;
+}
+
+.btn:hover {
+    background-color: #1a1a1a;
+    color: #ffffff;
+}
+
+/* Imagen de fondo + texto encima */
+.hero-section {
+    background-image: url("../assets/images/white_background.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: calc(100vh - 70px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 50px 20px;
+}
+
+.hero-content {
+    max-width: 750px;
+    width: 100%;
+    background-color: rgba(255, 255, 255, 0.65);
+    backdrop-filter: blur(4px);
+    padding: 40px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.hero-content h1 {
+    font-size: 2.8rem;
+    margin-bottom: 16px;
+    letter-spacing: 1px;
+}
+
+.hero-content h2 {
+    font-size: 1.6rem;
+    margin-top: 20px;
+    margin-bottom: 8px;
+}
+
+.hero-content h3 {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #333333;
+    margin-bottom: 8px;
+}
+
+.hero-content p {
+    font-size: 1.05rem;
+    line-height: 1.6;
+    color: #222222;
+}
