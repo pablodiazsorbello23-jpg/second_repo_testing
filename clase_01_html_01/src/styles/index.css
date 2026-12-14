@@ -1,9 +1,10 @@
 
 .card-container {
     display: grid;
-    gap: 40px;
+    gap: 10px;
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));    
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    margin: 0 auto;
 }
 
 
@@ -61,8 +62,8 @@
 }
 
 * {
-    margin: 0;
-    padding: 0;
+    margin: 2px;
+    padding: 2px;
     box-sizing: border-box;
 }
 
@@ -70,4 +71,16 @@ body {
     font-family: "Google Sans", Helvetica, sans-serif;
     color: #1a1a1a;
     min-height: 100vh;
+}
+
+footer {
+    text-align: center;
+}
+
+button {
+    position:fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 50px;
+    transition: 0.5s;
 }
